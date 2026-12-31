@@ -3,6 +3,9 @@
 ##
 ## Get latest from `dotnet new gitignore`
 
+# Added by Developer
+CVs/
+
 # dotenv files
 .env
 
